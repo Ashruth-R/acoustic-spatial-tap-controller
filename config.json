@@ -1,0 +1,54 @@
+{
+    "device_index": null,
+    "sample_rate": 44100,
+    "channels": 2,
+    "block_size": 512,
+    "input_gain": 2.2,
+    "tap_window_ms": 18,
+    "tap_timeout_sec": 0.35,
+    "debounce_sec": 0.12,
+    "bandpass_low": 100,
+    "bandpass_high": 3000,
+    "threshold": 0.016,
+    "auto_calibrate_multiplier": 3.2,
+    "tdoa_weight": 0.9,
+    "ild_weight": 1.7,
+    "actions": {
+        "Left": {
+            "1": {
+                "type": "none",
+                "value": ""
+            },
+            "2": {
+                "type": "media",
+                "value": "media_volume_down"
+            },
+            "3": {
+                "type": "media",
+                "value": "media_volume_mute"
+            },
+            "4": {
+                "type": "system",
+                "value": "lock"
+            }
+        },
+        "Right": {
+            "1": {
+                "type": "none",
+                "value": ""
+            },
+            "2": {
+                "type": "media",
+                "value": "media_volume_up"
+            },
+            "3": {
+                "type": "media",
+                "value": "media_play_pause"
+            },
+            "4": {
+                "type": "system",
+                "value": "alt_tab"
+            }
+        }
+    }
+}
